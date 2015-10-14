@@ -1,0 +1,1 @@
+[weblog](https://github.com/ghostrong/weblog/wiki)
